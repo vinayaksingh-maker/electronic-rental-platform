@@ -1,3 +1,6 @@
+🌐 **Live Demo:** [https://onrender.com](https://onrender.com)
+
+
 # Electronic Rental Platform
 
 A comprehensive Django-based platform for renting electronic devices like laptops, cameras, phones, and other electronics. The platform connects customers with shop owners and provides a complete rental management system.
@@ -28,7 +31,7 @@ Install Python 3.12 once, then open PowerShell in the project folder and run:
 .\start_server.bat
 \`\`\`
 
-The script creates a project virtual environment and installs dependencies on first use, then starts the server. Run the same command next time. The server is available at http://127.0.0.1:8000/.
+The script creates a project virtual environment and installs dependencies on first use, then starts the server. Run the same command next time. The server is available at https://electronic-rental-platform-3cra.onrender.com/.
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -84,21 +87,21 @@ The script creates a project virtual environment and installs dependencies on fi
    \`\`\`
 
 9. **Access the application**
-   - Main site: http://127.0.0.1:8000/
-   - Admin panel: http://127.0.0.1:8000/admin/
-   - Custom Admin Dashboard: http://127.0.0.1:8000/adminpanel/
+   - Main site: https://electronic-rental-platform-3cra.onrender.com/
+   - Admin panel: https://electronic-rental-platform-3cra.onrender.com/admin/
+   - Custom Admin Dashboard: https://electronic-rental-platform-3cra.onrender.com/adminpanel/
 
 ## User Roles Setup
 
 ### Creating User Accounts
 
 1. **Customer Account**
-   - Go to http://127.0.0.1:8000/signup/
+   - Go to https://electronic-rental-platform-3cra.onrender.com/signup/
    - Select "Customer" as user type
    - Fill in required details and register
 
 2. **Shop Owner Account**
-   - Go to http://127.0.0.1:8000/signup/
+   - Go to https://electronic-rental-platform-3cra.onrender.com/signup/
    - Select "Shop Owner" as user type
    - Fill in required details and register
 
